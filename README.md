@@ -173,21 +173,31 @@ The experiment assigned 42,000 customers into two groups:
 
 The static break-even delivery fee was estimated at approximately ₹17.05 per treatment order, assuming order volume remains unchanged.
 
+
 ## Power BI Dashboard
 
-The Power BI report contains four pages:
+The Power BI report contains four interactive pages:
 
-1. **Executive Overview:** Overall business performance and key KPIs.
-2. **Night Operations:** Night order demand, city performance, refunds, delivery performance and contribution.
-3. **Experiment Analysis:** Control versus treatment comparisons, weekly trends and financial impact.
-4. **CFO Recommendations:** Business decision, financial implications and recommended actions.
+1. Executive Overview
+2. Night Operations
+3. Experiment Analysis
+4. CFO Recommendations
 
-The repository includes:
+### Dashboard Files
 
-- The original interactive Power BI Desktop file (`.pbix`).
-- A PDF export of the dashboard pages.
+- [Download Interactive Power BI Dashboard (.pbix)](dashboard/Zippto_Night_Owl_Dashboard.pbix)
+- [View Dashboard PDF](dashboard/Zippto_Night_Owl_Dashboard.pdf)
 
-The public Power BI embedding option was unavailable due to organisation-level administrator restrictions. The PBIX file is provided for interactive exploration using Power BI Desktop.
+Note: Public Power BI embedding was unavailable due to organisation-level administrator restrictions. The PBIX file is provided for interactive exploration using Power BI Desktop.
+
+## Project Reports
+
+The following reports provide detailed documentation of the analysis and findings:
+
+- [Data Analysis and 12 Business Questions](reports/Zippto_Night_Owl_Analysis_and_12_QA.docx)
+- [Experiment Analysis Report](reports/Zippto_Night_Owl_Experiment_Analysis_Report.docx)
+- [CFO Decision Memo](reports/Zippto_Night_Owl_CFO_Memo.docx)
+- [AI Judgment and Validation](reports/07_ai_judgment.md)
 
 ## CFO Recommendation
 
